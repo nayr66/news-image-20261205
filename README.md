@@ -9,10 +9,10 @@ front page summing up Saturday 5 December 2026 (UTC).
 
 ## What is in the picture
 
-- 35 dated stories: 13 drawn scenes plus 22 brief items, every one
+- 29 dated stories: 13 drawn scenes plus 16 brief items, every one
   with a named source and a confidence tag.
-- Leads: five tankers claimed hit off Hormuz, 12 killed as Russia hits
-  the Kaniv dam, and the Fort Hood execution, first in 65 years.
+- Leads: 12 killed as Russia hits Ukraine, the Reko Diq mine siege
+  ends with 8 hostages dead, and storms flood 12 Gaza camps.
 - A world map with numbered pins matching stories 1-13.
 - A DATE CHECK box listing nearby stories left out on purpose
   because they belong to other days.
@@ -30,9 +30,9 @@ Saturday 5 December 2026.
 
 ## Notes on this version
 
-V1 follows the proven broadsheet formula: masthead, UTC timeline,
+V2 follows the #1-ranked formula for this day in full: masthead,
 six-number strip, three leads with WHY IT MATTERS, ten mediums,
-map pins, ALSO list, DATE CHECK and HOW SURE footer. All wording
-and drawings are original to this entry. Text is set in DejaVu,
-large enough to read at 300 pixels across, and the program is
-deterministic: two runs write byte-identical output.
+map pins 1-13, ALSO 16, DATE CHECK and EXCLUDED bars, and a HOW SURE
+footer. All wording and drawings are original to this entry. Text is
+set in DejaVu, large enough to read at 300 pixels across, and the
+program is deterministic: two runs write byte-identical output.
